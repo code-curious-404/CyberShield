@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Quiz | CyberShield</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+      <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h2>CyberShield</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="index.html">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="password.html">
+                    <i class="fa-solid fa-lock"></i>
+                    <span>Password Lab</span>
+                </a>
+                <a href="phishing.html">
+                    <i class="fa-solid fa-fish"></i>
+                    <span>Phishing Lab</span>
+                </a>
+                <a href="scanner.html">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>URL Scanner</span>
+                </a>
+                <a href="assistant.html">
+                    <i class="fa-solid fa-robot"></i>
+                    <span>CyberSensei AI</span>
+                </a>
+                <a href="quiz.html" class="active">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>Security Quiz</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <p><i class="fa-solid fa-shield"></i> Stay Secure</p>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <header class="top-header">
+                <div>
+                    <h1>Security Quiz</h1>
+                    <p>Test your cybersecurity knowledge.</p>
+                </div>
+            </header>
+
+            <!-- QUIZ INTRODUCTION -->
+            <section class="quiz-welcome">
+                <div>
+                    <h2>Ready to test your skills?</h2>
+                    <p>
+                        Challenge yourself with cybersecurity
+                        questions and learn from every answer.
+                    </p>
+                </div>
+                <i class="fa-solid fa-graduation-cap"></i>
+            </section>
+
+            <!-- QUIZ CONTAINER -->
+            <section class="quiz-container">
+
+                <!-- QUIZ STATUS -->
+                <div class="quiz-status">
+                    <span id="questionProgress">
+                        Question 1 of 10
+                    </span>
+                    <span>
+                        Score: <strong id="quizScore">0</strong>
+                    </span>
+                </div>
+
+                <!-- PROGRESS BAR -->
+                <div class="quiz-progress">
+                    <div id="quizProgressFill"></div>
+                </div>
+
+                <!-- QUESTION -->
+                <div class="question-card">
+                    <h2 id="questionText">
+                        Question will appear here.
+                    </h2>
+
+                    <!-- ANSWER OPTIONS -->
+                    <div id="answerOptions" class="answer-options">
+                    </div>
+                </div>
+
+                <!-- FEEDBACK -->
+                <div id="quizFeedback" class="quiz-feedback" hidden>
+                    <h3 id="feedbackTitle"></h3>
+                    <p id="feedbackText"></p>
+                </div>
+
+                <!-- NEXT BUTTON -->
+                <button id="nextQuestionBtn" disabled>
+                    Next Question
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </section>
+
+            <!-- FINAL RESULTS -->
+            <section id="quizResults" class="quiz-results" hidden>
+                <i class="fa-solid fa-trophy"></i>
+                <h2>Quiz Completed!</h2>
+                <p id="finalScore"></p>
+                <button id="restartQuizBtn">
+                    <i class="fa-solid fa-rotate-right"></i>
+                    Try Again
+                </button>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/quiz.js" defer></script>
+
+</body>
+</html>

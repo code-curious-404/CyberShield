@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSensei | CyberShield</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h2>CyberShield</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="index.html">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="password.html">
+                    <i class="fa-solid fa-lock"></i>
+                    <span>Password Lab</span>
+                </a>
+                <a href="phishing.html">
+                    <i class="fa-solid fa-fish"></i>
+                    <span>Phishing Lab</span>
+                </a>
+                <a href="scanner.html">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>URL Scanner</span>
+                </a>
+                <a href="assistant.html" class="active">
+                    <i class="fa-solid fa-robot"></i>
+                    <span>CyberSensei AI</span>
+                </a>
+                <a href="quiz.html">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>Security Quiz</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <p><i class="fa-solid fa-shield"></i> Stay Secure</p>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="top-header">
+                <div>
+                    <h1>CyberSensei</h1>
+                    <p>Your personal cybersecurity learning companion.</p>
+                </div>
+            </header>
+            <section class="assistant-welcome">
+                <div class="assistant-icon">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <h2>Meet CyberSensei</h2>
+                <p>
+                    Your friendly AI cybersecurity tutor.
+                    Ask questions, explore security concepts,
+                    and improve your cybersecurity knowledge.
+                </p>
+            </section>
+
+            <!-- BOTpress CHAT WILL APPEAR HERE -->
+            <section class="assistant-chat">
+                <div id="bp-embedded-webchat"></div>
+            </section>
+        </main>
+    </div>
+    <script src="js/main.js" defer></script>
+
+    <!-- BOTPRESS INTEGRATION -->
+    <script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2026/11/24/11/20261124110002-9POL0EAI.js" defer></script>
+
+</body>
+</html>

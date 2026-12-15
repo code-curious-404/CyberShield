@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield | URL Scanner</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h2>CyberShield</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="index.html">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="password.html">
+                    <i class="fa-solid fa-lock"></i>
+                    <span>Password Lab</span>
+                </a>
+                <a href="phishing.html">
+                    <i class="fa-solid fa-fish"></i>
+                    <span>Phishing Lab</span>
+                </a>
+                <a href="scanner.html" class="active">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>URL Scanner</span>
+                </a>
+                <a href="assistant.html">
+                    <i class="fa-solid fa-robot"></i>
+                    <span>CyberSensei AI</span>
+                </a>
+                <a href="quiz.html">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>Security Quiz</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <p><i class="fa-solid fa-shield"></i> Stay Secure</p>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <header>
+                <h1>URL Security Scanner</h1>
+                <p>Inspect suspicious URLs and identify potential security threats.</p>
+            </header>
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome-card scanner-welcome">
+                <div>
+                    <h2><i class="fa-solid fa-shield-halved"></i> Don't Trust Every Link.</h2>
+                    <p>
+                        Before clicking a link, investigate it.
+                        CyberShield helps you identify suspicious URL
+                        patterns and understand common online threats.
+                    </p>
+                </div>
+            </section>
+
+            <!-- SCANNER SECTION -->
+            <section class="scanner-section">
+                <div class="scanner-heading">
+                    <h2><i class="fa-solid fa-radar"></i> URL Analysis Engine</h2>
+                    <p>
+                        Enter a URL below to begin your security investigation.
+                    </p>
+                </div>
+
+                <!-- URL INPUT -->
+                <div class="scanner-input-card">
+                    <label for="urlInput">Enter URL to analyse</label>
+                    <div class="url-input-group">
+                        <i class="fa-solid fa-link"></i>
+                        <input type="text" id="urlInput" placeholder="https://example.com" autocomplete="off">
+                        <button type="button" id="scanBtn">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            Analyse URL
+                        </button>
+                    </div>
+                    <p class="scanner-note">
+                        <i class="fa-solid fa-circle-info"></i>
+                        This scanner uses local URL analysis. Do not visit
+                        suspicious links to test them.
+                    </p>
+                </div>
+
+                <!-- SCAN RESULTS -->
+                <div class="scanner-results" id="scanResults" hidden>
+                    <div class="results-heading">
+                        <h2>Analysis Results</h2>
+                        <span id="riskBadge" class="risk-badge">
+                            Awaiting Analysis
+                        </span>
+                    </div>
+
+                    <!-- RISK SCORE -->
+                    <div class="risk-score-card">
+                        <h3>Security Risk Score</h3>
+                        <div class="risk-score">
+                            <span id="riskScore">0</span>
+                            <span>/ 100</span>
+                        </div>
+                        <div class="risk-progress">
+                            <div id="riskFill"></div>
+                        </div>
+                        <p id="riskDescription">
+                            Your URL analysis results will appear here.
+                        </p>
+                    </div>
+
+                    <!-- SCANNED URL -->
+                    <div class="scanned-url-card">
+                        <h3>
+                            <i class="fa-solid fa-globe"></i>
+                            Scanned URL
+                        </h3>
+                        <p id="scannedUrl">No URL analysed yet.</p>
+                    </div>
+
+                    <!-- SECURITY FINDINGS -->
+                    <div class="findings-card">
+                        <h3>
+                            <i class="fa-solid fa-list-check"></i>
+                            Security Findings
+                        </h3>
+                        <ul id="findingsList">
+                            <li>No findings available yet.</li>
+                        </ul>
+                    </div>
+
+                    <!-- RECOMMENDATION -->
+                    <div class="recommendation-card">
+                        <h3>
+                            <i class="fa-solid fa-lightbulb"></i>
+                            Security Recommendation
+                        </h3>
+                        <p id="recommendationText">
+                            Run an analysis to receive security recommendations.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js" defer></script>
+    <script src="js/scanner.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Lab | CyberShield</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h2>CyberShield</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="index.html">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="password.html">
+                    <i class="fa-solid fa-lock"></i>
+                    <span>Password Lab</span>
+                </a>
+                <a href="phishing.html" class="active">
+                    <i class="fa-solid fa-fish"></i>
+                    <span>Phishing Lab</span>
+                </a>
+                <a href="scanner.html">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>URL Scanner</span>
+                </a>
+                <a href="assistant.html">
+                    <i class="fa-solid fa-robot"></i>
+                    <span>CyberSensei AI</span>
+                </a>
+                <a href="quiz.html">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>Security Quiz</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>System Online</span>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <!-- PAGE HEADER -->
+            <header class="top-header">
+                <div>
+                    <h1>Phishing Lab</h1>
+                    <p>Investigate suspicious messages and test your awareness.</p>
+                </div>
+                <div class="status-indicator">
+                    <span class="status-dot"></span>
+                    Training Mode
+                </div>
+            </header>
+
+            <!-- INTRODUCTION -->
+            <section class="welcome-card phishing-welcome">
+                <div>
+                    <span class="welcome-label">CYBERSECURITY TRAINING</span>
+                    <h2>Think Before You Click.</h2>
+                    <p>
+                        Investigate simulated emails, identify suspicious
+                        indicators and learn how to recognise phishing attacks.
+                    </p>
+                </div>
+                <div class="welcome-icon">
+                    <i class="fa-solid fa-envelope-circle-check"></i>
+                </div>
+            </section>
+
+            <!-- PHISHING LAB -->
+            <section class="phishing-section">
+
+<!-- PHISHING DETECTION GUIDE -->
+<section class="phishing-guide">
+    <div class="guide-heading">
+        <span class="welcome-label">LEARN BEFORE YOU INVESTIGATE</span>
+        <h2><i class="fa-solid fa-shield-halved"></i> Know the Phishing Red Flags</h2>
+        <p>
+            Phishing messages often use tricks to make you reveal
+            personal information or click dangerous links.
+            Learn what to look for before starting your investigations.
+        </p>
+    </div>
+
+    <div class="guide-grid">
+
+        <div class="guide-card">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Suspicious Sender</h3>
+            <p>Check whether the sender's email address really belongs
+            to the organisation they claim to represent.</p>
+        </div>
+
+        <div class="guide-card">
+            <i class="fa-solid fa-clock"></i>
+            <h3>Urgency and Threats</h3>
+            <p>Be cautious of messages threatening account suspension
+            or demanding immediate action.</p>
+        </div>
+
+        <div class="guide-card">
+            <i class="fa-solid fa-key"></i>
+            <h3>Requests for Secrets</h3>
+            <p>Unexpected requests for passwords, PINs, OTPs or
+            banking information are major warning signs.</p>
+        </div>
+
+        <div class="guide-card">
+            <i class="fa-solid fa-link"></i>
+            <h3>Suspicious Links</h3>
+            <p>Check whether a link's destination matches the
+            organisation it claims to represent. Never click
+            suspicious links just to investigate them.</p>
+        </div>
+
+        <div class="guide-card">
+            <i class="fa-solid fa-paperclip"></i>
+            <h3>Unexpected Attachments</h3>
+            <p>Be careful with unexpected files, especially those
+            asking you to enable macros or run programs.</p>
+        </div>
+
+        <div class="guide-card">
+            <i class="fa-solid fa-comment-dots"></i>
+            <h3>Unusual Language</h3>
+            <p>Watch for generic greetings, strange wording,
+            unexpected requests and messages that don't fit
+            the normal context.</p>
+        </div>
+
+    </div>
+
+    <p class="guide-reminder">
+        <i class="fa-solid fa-lightbulb"></i>
+        Remember: One warning sign does not automatically prove
+        a message is phishing. Examine the whole message and
+        verify suspicious requests independently.
+    </p>
+</section>
+                <!-- PROGRESS AND SCORE -->
+                <div class="phishing-stats">
+                    <div class="phishing-stat-card">
+                        <span>INVESTIGATION</span>
+                        <h3 id="currentProgress">1 / 10</h3>
+                    </div>
+                    <div class="phishing-stat-card">
+                        <span>YOUR SCORE</span>
+                        <h3 id="scoreDisplay">0</h3>
+                    </div>
+                </div>
+
+                <!-- INVESTIGATION LAYOUT -->
+                <div class="phishing-layout">
+
+                    <!-- EMAIL INBOX -->
+                    <div class="inbox-card">
+                        <div class="inbox-heading">
+                            <h3>
+                                <i class="fa-solid fa-inbox"></i>
+                                Investigation Inbox
+                            </h3>
+                            <span>10 MESSAGES</span>
+                        </div>
+                        <div id="scenarioList">
+
+                            <!-- JavaScript will generate email list here -->
+                        </div>
+                    </div>
+
+                    <!-- EMAIL INVESTIGATION -->
+                    <div class="investigation-card">
+                        <div class="investigation-heading">
+                            <span class="investigation-label">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                EMAIL INVESTIGATION
+                            </span>
+                            <span class="difficulty-label">
+                                ANALYSE
+                            </span>
+                        </div>
+
+                        <!-- EMAIL DETAILS -->
+                        <div class="email-details">
+                            <div class="email-field">
+                                <span>FROM</span>
+                                <p id="emailSender">Loading sender...</p>
+                            </div>
+                            <div class="email-field">
+                                <span>SUBJECT</span>
+                                <h3 id="emailSubject">Loading email...</h3>
+                            </div>
+                        </div>
+
+                        <!-- EMAIL BODY -->
+                        <div class="email-body" id="emailBody">
+                            Loading investigation...
+
+                        </div>
+
+                        <!-- LINK AREA -->
+                        <div class="email-link-area">
+                            <span>LINK FOUND IN MESSAGE</span>
+                            <p id="emailLink">No link available</p>
+                        </div>
+
+                        <!-- INVESTIGATION QUESTION -->
+                        <div class="verdict-section">
+                            <h3>
+                                <i class="fa-solid fa-shield-halved"></i>
+                                What's your verdict?
+                            </h3>
+                            <p>
+                                Based on the available evidence, classify
+                                this message.
+                            </p>
+                            <div class="verdict-buttons">
+                                <button type="button" id="phishingBtn" class="verdict-btn phishing-choice">
+                                    <i class="fa-solid fa-triangle-exclamation"></i>
+                                    Phishing
+                                </button>
+                                <button type="button" id="legitimateBtn" class="verdict-btn legitimate-choice">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                    Legitimate
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- FEEDBACK -->
+                        <div id="feedbackBox" class="feedback-box">
+                            <h3 id="feedbackTitle">
+                                Awaiting your investigation
+                            </h3>
+                            <p id="feedbackText">
+                                Examine the sender, subject, message and link
+                                before making your decision.
+                            </p>
+                        </div>
+
+                        <!-- NEXT BUTTON -->
+                        <button type="button" id="nextScenarioBtn" class="next-scenario-btn" disabled>
+                            Next Investigation
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js" defer></script>
+    <script src="js/phishing.js" defer></script>
+    
+</body>
+</html>
