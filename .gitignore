@@ -1,0 +1,21 @@
+# Secrets: never commit these
+.env
+*.env
+secrets.json
+*.key
+*.pem
+
+# Operating system junk
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor settings
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Dependencies (for later projects)
+node_modules/
