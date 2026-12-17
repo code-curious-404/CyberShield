@@ -1,5 +1,7 @@
 # 🛡️ CyberShield
 
+🔗 **Live demo:** https://code-curious-404.github.io/CyberShield/
+
 **Learn to spot the scam before the scam spots you.** A hands-on cybersecurity learning hub built with HTML, CSS and JavaScript.
 
 CyberShield is a multi-page web app that teaches everyday cybersecurity skills through small interactive tools: check a password, investigate a suspicious email, inspect a risky link, chat with an AI tutor and test your knowledge.
